@@ -4,6 +4,8 @@
 
 Built for the **Solana × CoinGecko "Long Tail" hackathon — AI Agents track**.
 
+**▶ Demo video (1:22):** https://youtu.be/QY-9Jui84Mk · **Build in public:** https://x.com/jaycee9178/status/2129858616064721339
+
 > **Data by Coingecko API.** Every market, pool and holder figure in the console and reports comes from a live CoinGecko call recorded in the source ledger. Nothing is seeded, estimated or mocked.
 
 ![Sentinel dashboard](screenshots/sentinel.png)
