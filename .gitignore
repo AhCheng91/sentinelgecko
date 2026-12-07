@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build output
+dist/
+web/dist/
+
+# Environment — NEVER commit real keys
+.env
+.env.local
+.env.*.local
+
+# Recordings / media artifacts
+*.mp4
+*.webm
+*.srt
+*.ass
+*.vtt
+
+# Test / tooling artifacts
+screenshots/*.tmp.png
+*.log
+.DS_Store
